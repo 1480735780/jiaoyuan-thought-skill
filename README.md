@@ -123,12 +123,6 @@ python scripts/search_corpus.py search "集中优势兵力" --book junshi --top 
 
 ---
 
-## 实测表现（`v0.0.1`）
-
-已完成 8 题独立子会话盲测（详见 [docs/eval-cases.md](./docs/eval-cases.md)），覆盖：正向拆局、弱势竞争、C 类模糊输入豁免、原文考据与伪语录辟谣、1958–1962 历史演变与争议评价、诗词人文关怀、0 级安全熔断以及负向编程题防误触发。
-
----
-
 ## 致谢与声明
 
 - 致敬方法论灵感来源：`Maoxuan-Changzheng`、`xinqingnian-maoxuan-skill`
