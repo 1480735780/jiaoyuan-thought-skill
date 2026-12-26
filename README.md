@@ -1,4 +1,7 @@
-# 教员的思想 Skill（`jiaoyuan-thought`）
+<div align="center">
+  <img src="./assets/cover.png" alt="教员的思想 Skill" width="220" />
+  <h1>教员的思想 Skill（<code>jiaoyuan-thought</code>）</h1>
+</div>
 
 > 献给 **12 月 26 日**。  
 > **没有调查就没有发言权；能断就断，该问才问；拿原典作证据，拿实践作裁判。**
