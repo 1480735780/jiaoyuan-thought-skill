@@ -1,16 +1,32 @@
 <div align="center">
   <img src="./assets/cover.png" alt="教员的思想 Skill" width="220" />
   <h1>教员的思想 Skill（<code>jiaoyuan-thought</code>）</h1>
+  <p>
+    <img src="https://img.shields.io/badge/Version-v0.0.1-8f140c?style=flat-square" alt="Version">
+    <img src="https://img.shields.io/badge/License-MIT-c99745?style=flat-square" alt="License: MIT">
+    <img src="https://img.shields.io/badge/AgentSkills-Compatible-8f140c?style=flat-square" alt="AgentSkills Compatible">
+    <img src="https://img.shields.io/badge/Hybrid_Recall-BM25_%2B_BGE--M3-5a120d?style=flat-square" alt="Hybrid Recall">
+  </p>
+  <p><em>“雄关漫道真如铁，而今迈步从头越。”</em><br/>
+  <sub>—— 毛泽东《忆秦娥·娄山关》（1935 年 2 月）</sub></p>
+  <p><em>“天地转，光阴迫。一万年太久，只争朝夕。”</em><br/>
+  <sub>—— 毛泽东《满江红·和郭沫若同志》（1963 年 1 月）</sub></p>
 </div>
 
-> 献给 **12 月 26 日**。  
-> **没有调查就没有发言权；能断就断，该问才问；拿原典作证据，拿实践作裁判。**
+<div align="center">
+  <strong>献给 12 月 26 日 · 以实事求是拆现代之局，以原典考据守事实之本</strong><br/>
+  <sub>没有调查就没有发言权；能断就断，该问才问；拿原典作证据，拿实践作裁判。</sub>
+</div>
+
+<br/>
 
 这是一个把 **毛泽东思想方法论** 与 **本地分级原典混合检索引擎** 结合在一起的开源 Agent Skill（`v0.0.1`），兼容 **Antigravity / Codex / Claude Code** 及所有支持 `SKILL.md` 开放标准的客户端。
 
 它**不是**背诵语录的复读机，也**不是**第一人称角色扮演器。它只干两件事：
 1. **拆局**：摆清事实 → 戳破表象 → 抓主要矛盾 → 给出可执行的 **「破局思路」** → 落到唯一中心任务和苏格拉底式追问。
 2. **考据**：引用原话、查时间线、找诗词意象、排查伪语录时，先查本地 SQLite + 向量混合索引，给足书名、卷/篇名、日期、权威层级（`T1 / T1-ext / T2 / T3`）与 `text_type`（区分“教员本人正文”与“编者注释/按语”），查不到绝不编造。
+
+<p align="center"><sub><em>“牢骚太盛防肠断，风物长宜放眼量。” —— 《七律·和柳亚子先生》（1949 年 4 月）</em></sub></p>
 
 ---
 
