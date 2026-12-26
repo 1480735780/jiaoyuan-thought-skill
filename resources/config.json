@@ -1,0 +1,12 @@
+{
+  "skill_name": "jiaoyuan-thought",
+  "display_name": "教员的思想 skill",
+  "corpus_dir": "./corpus",
+  "embed_env_file": "./corpus/.env",
+  "embed_base_url": "https://api.siliconflow.cn/v1/embeddings",
+  "embed_model": "BAAI/bge-m3",
+  "default_style": "sharp_plain",
+  "default_search_mode": "hybrid",
+  "default_top_k": 6,
+  "version": "0.0.1"
+}

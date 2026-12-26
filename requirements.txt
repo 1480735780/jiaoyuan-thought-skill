@@ -1,0 +1,8 @@
+pymupdf>=1.24.0
+beautifulsoup4>=4.12.0
+lxml>=5.0.0
+jieba>=0.42.1
+numpy>=1.26.0
+# Optional: only needed if you have scanned PDFs requiring local OCR
+# rapidocr_onnxruntime>=1.2.3
+# onnxruntime>=1.18.0

@@ -1,0 +1,28 @@
+# Local secrets (NEVER commit!)
+.env
+*.env
+!.env.example
+
+# Copyrighted books & generated local corpus / indexes (NEVER commit!)
+books/
+corpus/
+raw_pages/
+ocr_cache/
+*.db
+*.sqlite
+*.sqlite3
+*.npy
+*.f16
+*.jsonl
+*.pdf
+*.epub
+*.mobi
+*.docx
+*.txt
+!requirements.txt
+
+# Python & OS noise
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
